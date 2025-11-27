@@ -1,0 +1,19 @@
+{
+    "nombre": "Proyecto ToDo List",
+    "descripcion": "Proyecto web con backend api en Java con Spring Boot y frontend con React",
+    "fechaInicio": "2025-12-23",
+    "fechaFin": "2026-02-14",
+    "usuario": {
+        "id": 1
+    }
+}
+
+{
+    "nombre": "Proyecto Ecommerce Web",
+    "descripcion": "Proyecto Ecommerce web con backend nodejs con api en express y frontend con Angular",
+    "fechaInicio": "2025-11-30",
+    "fechaFin": "2026-02-02",
+    "usuario": {
+        "id": 2
+    }
+}

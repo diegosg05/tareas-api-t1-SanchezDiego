@@ -1,0 +1,11 @@
+{
+  "nombre": "Diego",
+  "email": "diego@gmail.com",
+  "rol": "admin"
+}
+
+{
+  "nombre": "Diego 2xd",
+  "email": "diego2@gmail.com",
+  "rol": "admin"
+}

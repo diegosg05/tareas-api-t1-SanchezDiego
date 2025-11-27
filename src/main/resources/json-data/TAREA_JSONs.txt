@@ -1,0 +1,18 @@
+
+{
+    "titulo": "Microservicio de tareas",
+    "descripcion": "Desarrollar el microservicio de tareas",
+    "estado": "EN_PROGRESO",
+    "prioridad": "ALTA",
+    "proyecto": {
+        "id": 1
+    }
+}
+
+{
+    "titulo": "Pasarela de Pagos",
+    "descripcion": "Integrar la api de pasarela de pagos de Stripe",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 2
+}
